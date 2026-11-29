@@ -9,12 +9,13 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 
 ### 🌟 Open Source Contributions
 
-*157 PRs · 56 upstream repos · 43 merged · 25 in review · November 2026*
+*159 PRs · 58 upstream repos · 44 merged · 26 in review · November 2026*
 
 **Merged**
 
 | PR | Repo | Change |
 |----|------|--------|
+| [#187](https://github.com/Kartik8Dwivedi/Ditto/pull/187) | `Kartik8Dwivedi/Ditto` | refactor(validators): share one objectId validator across the four schem… |
 | [#321](https://github.com/qybaihe/bla/pull/321) | `qybaihe/bla` (7.1k⭐) | fix(benchmark): land EVM showcase jumps on their JUMPDEST |
 | [#792](https://github.com/kajisho5/ffmpeg-skill/pull/792) | `kajisho5/ffmpeg-skill` (12k⭐) | fix: a sound-only decode of an MPEG-TS or MPEG-PS counts from the file's… |
 | [#1012](https://github.com/jannskiee/floe/pull/1012) | `jannskiee/floe` | fix(server): log the error code when a Cloudflare TURN mint fails |
@@ -76,7 +77,7 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 | [#2020](https://github.com/yamadashy/repomix/pull/2020) | `yamadashy/repomix` (29k⭐) | fix(mcp): allow root workspace directory in sandbox containment check |
 | [#2220](https://github.com/1jehuang/jcode/pull/2220) | `1jehuang/jcode` (22k⭐) | fix(provider): honour api = "responses" on named OpenAI-compatible profi… |
 
-Plus open work in `OpenBot`, `codex-switcher`, `caura`, `awesome-pre-commit`, `plugins`, `dask`, `firecrawl-mcp-server`, `bifrost`, `app-store-compliance`, `awesome-mcp-devtools`, `pytest`, `Trail-Code`.
+Plus open work in `OpenBot`, `codex-switcher`, `caura`, `awesome-pre-commit`, `plugins`, `dask`, `firecrawl-mcp-server`, `bifrost`, `app-store-compliance`, `onnx`, `awesome-mcp-devtools`, `pytest`, `Trail-Code`.
 
 ---
 
