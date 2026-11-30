@@ -9,12 +9,13 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 
 ### 🌟 Open Source Contributions
 
-*159 PRs · 57 upstream repos · 45 merged · 24 in review · November 2026*
+*162 PRs · 58 upstream repos · 46 merged · 26 in review · November 2026*
 
 **Merged**
 
 | PR | Repo | Change |
 |----|------|--------|
+| [#1099](https://github.com/erkamyaman/rust-anything/pull/1099) | `erkamyaman/rust-anything` (8.9k⭐) | fix(pyconv): keep a non-code-unit $utf16 list a plain dict |
 | [#2433](https://github.com/mjmirza/app-store-compliance/pull/2433) | `mjmirza/app-store-compliance` (8.5k⭐) | fix(guard): prune build output, tool caches and npm lockfiles from the s… |
 | [#187](https://github.com/Kartik8Dwivedi/Ditto/pull/187) | `Kartik8Dwivedi/Ditto` | refactor(validators): share one objectId validator across the four schem… |
 | [#321](https://github.com/qybaihe/bla/pull/321) | `qybaihe/bla` (7.1k⭐) | fix(benchmark): land EVM showcase jumps on their JUMPDEST |
@@ -78,7 +79,7 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 | [#2020](https://github.com/yamadashy/repomix/pull/2020) | `yamadashy/repomix` (29k⭐) | fix(mcp): allow root workspace directory in sandbox containment check |
 | [#2220](https://github.com/1jehuang/jcode/pull/2220) | `1jehuang/jcode` (22k⭐) | fix(provider): honour api = "responses" on named OpenAI-compatible profi… |
 
-Plus open work in `OpenBot`, `codex-switcher`, `caura`, `awesome-pre-commit`, `plugins`, `dask`, `firecrawl-mcp-server`, `bifrost`, `onnx`, `awesome-mcp-devtools`, `Trail-Code`.
+Plus open work in `OpenBot`, `codex-switcher`, `caura`, `awesome-pre-commit`, `plugins`, `dask`, `firecrawl-mcp-server`, `bifrost`, `onnx`, `awesome-mcp-devtools`, `Trail-Code`, `vapi-network`.
 
 ---
 
