@@ -9,12 +9,13 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 
 ### 🌟 Open Source Contributions
 
-*162 PRs · 58 upstream repos · 46 merged · 26 in review · November 2026*
+*164 PRs · 59 upstream repos · 47 merged · 27 in review · December 2026*
 
 **Merged**
 
 | PR | Repo | Change |
 |----|------|--------|
+| [#110](https://github.com/vAPI-Network/vapi-network/pull/110) | `vAPI-Network/vapi-network` (6.0k⭐) | fix(core): keep the X-PAYMENT header ASCII so 402 challenges with non-AS… |
 | [#1099](https://github.com/erkamyaman/rust-anything/pull/1099) | `erkamyaman/rust-anything` (8.9k⭐) | fix(pyconv): keep a non-code-unit $utf16 list a plain dict |
 | [#2433](https://github.com/mjmirza/app-store-compliance/pull/2433) | `mjmirza/app-store-compliance` (8.5k⭐) | fix(guard): prune build output, tool caches and npm lockfiles from the s… |
 | [#187](https://github.com/Kartik8Dwivedi/Ditto/pull/187) | `Kartik8Dwivedi/Ditto` | refactor(validators): share one objectId validator across the four schem… |
@@ -67,6 +68,7 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 | PR | Repo | Change |
 |----|------|--------|
 | [#5409](https://github.com/firecrawl/firecrawl/pull/5409) | `firecrawl/firecrawl` (196k⭐) | fix(python-sdk): retain extracted attributes on Document |
+| [#1767](https://github.com/mvanhorn/last30days-skill/pull/1767) | `mvanhorn/last30days-skill` (68k⭐) | fix(competitors): stop JSON null snippets from becoming "None" peers |
 | [#3026](https://github.com/MemPalace/mempalace/pull/3026) | `MemPalace/mempalace` (61k⭐) | fix(chroma): repair a few colliding HNSW labels instead of quarantining … |
 | [#49609](https://github.com/BerriAI/litellm/pull/49609) | `BerriAI/litellm` (59k⭐) | fix(otel): export virtual key metadata into baggage when allowlisted |
 | [#41243](https://github.com/BerriAI/litellm/pull/41243) | `BerriAI/litellm` (59k⭐) | fix(passthrough): keep adaptive thinking/effort on native /v1/messages p… |
@@ -77,9 +79,8 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 | [#67465](https://github.com/ray-project/ray/pull/67465) | `ray-project/ray` (44k⭐) | Fix train_test_split sizes lost to float truncation and stratified counts |
 | [#497](https://github.com/hypit-ai/hypit/pull/497) | `hypit-ai/hypit` (30k⭐) | fix(visual-track): declare VisualClipMotion as a Track Surface output |
 | [#2020](https://github.com/yamadashy/repomix/pull/2020) | `yamadashy/repomix` (29k⭐) | fix(mcp): allow root workspace directory in sandbox containment check |
-| [#2220](https://github.com/1jehuang/jcode/pull/2220) | `1jehuang/jcode` (22k⭐) | fix(provider): honour api = "responses" on named OpenAI-compatible profi… |
 
-Plus open work in `OpenBot`, `codex-switcher`, `caura`, `awesome-pre-commit`, `plugins`, `dask`, `firecrawl-mcp-server`, `bifrost`, `onnx`, `awesome-mcp-devtools`, `Trail-Code`, `vapi-network`.
+Plus open work in `jcode`, `OpenBot`, `codex-switcher`, `caura`, `awesome-pre-commit`, `plugins`, `dask`, `firecrawl-mcp-server`, `bifrost`, `onnx`, `awesome-mcp-devtools`, `mypy`, `Trail-Code`.
 
 ---
 
