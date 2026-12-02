@@ -9,7 +9,7 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 
 ### 🌟 Open Source Contributions
 
-*164 PRs · 59 upstream repos · 47 merged · 27 in review · December 2026*
+*165 PRs · 60 upstream repos · 47 merged · 28 in review · December 2026*
 
 **Merged**
 
@@ -80,7 +80,7 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 | [#497](https://github.com/hypit-ai/hypit/pull/497) | `hypit-ai/hypit` (30k⭐) | fix(visual-track): declare VisualClipMotion as a Track Surface output |
 | [#2020](https://github.com/yamadashy/repomix/pull/2020) | `yamadashy/repomix` (29k⭐) | fix(mcp): allow root workspace directory in sandbox containment check |
 
-Plus open work in `jcode`, `OpenBot`, `codex-switcher`, `caura`, `awesome-pre-commit`, `plugins`, `dask`, `firecrawl-mcp-server`, `bifrost`, `onnx`, `awesome-mcp-devtools`, `mypy`, `Trail-Code`.
+Plus open work in `jcode`, `OpenBot`, `codex-switcher`, `caura`, `awesome-pre-commit`, `plugins`, `dask`, `firecrawl-mcp-server`, `bifrost`, `onnx`, `awesome-mcp-devtools`, `mypy`, `Trail-Code`, `xerj`.
 
 ---
 
