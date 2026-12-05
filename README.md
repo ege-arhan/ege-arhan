@@ -9,7 +9,7 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 
 ### 🌟 Open Source Contributions
 
-*166 PRs · 60 upstream repos · 48 merged · 27 in review · December 2026*
+*169 PRs · 63 upstream repos · 48 merged · 30 in review · December 2026*
 
 **Merged**
 
@@ -77,11 +77,11 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 | [#71842](https://github.com/pandas-dev/pandas/pull/71842) | `pandas-dev/pandas` (50k⭐) | BUG: json_normalize max_level KeyError for non-string mapping keys (GH#7… |
 | [#2020](https://github.com/alibaba/open-code-review/pull/2020) | `alibaba/open-code-review` (46k⭐) | fix(tool): keep code_search workspace mode working with submodule.recurse |
 | [#67465](https://github.com/ray-project/ray/pull/67465) | `ray-project/ray` (44k⭐) | Fix train_test_split sizes lost to float truncation and stratified counts |
+| [#1003](https://github.com/BaaRai/ARTEX/pull/1003) | `BaaRai/ARTEX` (33k⭐) | fix(tools): keep coverage-only tools out of the shared domain registry |
 | [#497](https://github.com/hypit-ai/hypit/pull/497) | `hypit-ai/hypit` (30k⭐) | fix(visual-track): declare VisualClipMotion as a Track Surface output |
 | [#2020](https://github.com/yamadashy/repomix/pull/2020) | `yamadashy/repomix` (29k⭐) | fix(mcp): allow root workspace directory in sandbox containment check |
-| [#3832](https://github.com/xerj-org/xerj/pull/3832) | `xerj-org/xerj` (23k⭐) | fix(autoindex): split diverged identical files into two groups |
 
-Plus open work in `jcode`, `OpenBot`, `codex-switcher`, `caura`, `plugins`, `dask`, `firecrawl-mcp-server`, `bifrost`, `nod`, `onnx`, `awesome-mcp-devtools`, `mypy`, `Trail-Code`.
+Plus open work in `jcode`, `OpenBot`, `codex-switcher`, `caura`, `awesome-llm-security`, `plugins`, `dask`, `firecrawl-mcp-server`, `opencodex`, `bifrost`, `nod`, `onnx`, `awesome-mcp-devtools`, `mypy`, `Trail-Code`, `xerj`.
 
 ---
 
