@@ -15,6 +15,7 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 
 | PR | Repo | Change |
 |----|------|--------|
+| [#27](https://github.com/cconverse711/awesome-pre-commit/pull/27) | `cconverse711/awesome-pre-commit` | Add diffshield to Python hooks |
 | [#1767](https://github.com/mvanhorn/last30days-skill/pull/1767) | `mvanhorn/last30days-skill` (68k⭐) | fix(competitors): stop JSON null snippets from becoming "None" peers |
 | [#110](https://github.com/vAPI-Network/vapi-network/pull/110) | `vAPI-Network/vapi-network` (6.0k⭐) | fix(core): keep the X-PAYMENT header ASCII so 402 challenges with non-AS… |
 | [#1099](https://github.com/erkamyaman/rust-anything/pull/1099) | `erkamyaman/rust-anything` (8.9k⭐) | fix(pyconv): keep a non-code-unit $utf16 list a plain dict |
@@ -60,7 +61,6 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 | [#961](https://github.com/MakazhanAlpamys/Soup/pull/961) | `MakazhanAlpamys/Soup` (6.9k⭐) | feat(mlx): widen sft table to remaining four CUDA-only fields |
 | [#957](https://github.com/MakazhanAlpamys/Soup/pull/957) | `MakazhanAlpamys/Soup` (6.9k⭐) | docs(readme): polish Turkish translation for v0.75.0 release |
 | [#81](https://github.com/open-devhub/website/pull/81) | `open-devhub/website` | fix(footer): replace All rights reserved with GPL-3.0 license link |
-| [#629](https://github.com/yakew7/Fair-Code/pull/629) | `yakew7/Fair-Code` | docs(profiler): correct bias audit count from six to seven |
 | [#30318](https://github.com/lingdojo/kana-dojo/pull/30318) | `lingdojo/kana-dojo` (3.4k⭐) | content: add new japanese false friend |
 | [#39](https://github.com/gczobel/calibre_mcp_server/pull/39) | `gczobel/calibre_mcp_server` | docs(tool-surface): remove stale claim that non-link custom columns retu… |
 
@@ -81,7 +81,7 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 | [#2020](https://github.com/yamadashy/repomix/pull/2020) | `yamadashy/repomix` (29k⭐) | fix(mcp): allow root workspace directory in sandbox containment check |
 | [#3832](https://github.com/xerj-org/xerj/pull/3832) | `xerj-org/xerj` (23k⭐) | fix(autoindex): split diverged identical files into two groups |
 
-Plus open work in `jcode`, `OpenBot`, `codex-switcher`, `caura`, `awesome-pre-commit`, `plugins`, `dask`, `firecrawl-mcp-server`, `bifrost`, `onnx`, `awesome-mcp-devtools`, `mypy`, `Trail-Code`.
+Plus open work in `jcode`, `OpenBot`, `codex-switcher`, `caura`, `plugins`, `dask`, `firecrawl-mcp-server`, `bifrost`, `nod`, `onnx`, `awesome-mcp-devtools`, `mypy`, `Trail-Code`.
 
 ---
 
