@@ -9,12 +9,13 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 
 ### 🌟 Open Source Contributions
 
-*169 PRs · 63 upstream repos · 48 merged · 30 in review · December 2026*
+*169 PRs · 62 upstream repos · 49 merged · 28 in review · December 2026*
 
 **Merged**
 
 | PR | Repo | Change |
 |----|------|--------|
+| [#1003](https://github.com/BaaRai/ARTEX/pull/1003) | `BaaRai/ARTEX` (33k⭐) | fix(tools): keep coverage-only tools out of the shared domain registry |
 | [#27](https://github.com/cconverse711/awesome-pre-commit/pull/27) | `cconverse711/awesome-pre-commit` | Add diffshield to Python hooks |
 | [#1767](https://github.com/mvanhorn/last30days-skill/pull/1767) | `mvanhorn/last30days-skill` (68k⭐) | fix(competitors): stop JSON null snippets from becoming "None" peers |
 | [#110](https://github.com/vAPI-Network/vapi-network/pull/110) | `vAPI-Network/vapi-network` (6.0k⭐) | fix(core): keep the X-PAYMENT header ASCII so 402 challenges with non-AS… |
@@ -69,7 +70,6 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 | PR | Repo | Change |
 |----|------|--------|
 | [#5409](https://github.com/firecrawl/firecrawl/pull/5409) | `firecrawl/firecrawl` (196k⭐) | fix(python-sdk): retain extracted attributes on Document |
-| [#3026](https://github.com/MemPalace/mempalace/pull/3026) | `MemPalace/mempalace` (61k⭐) | fix(chroma): repair a few colliding HNSW labels instead of quarantining … |
 | [#49609](https://github.com/BerriAI/litellm/pull/49609) | `BerriAI/litellm` (59k⭐) | fix(otel): export virtual key metadata into baggage when allowlisted |
 | [#41243](https://github.com/BerriAI/litellm/pull/41243) | `BerriAI/litellm` (59k⭐) | fix(passthrough): keep adaptive thinking/effort on native /v1/messages p… |
 | [#41012](https://github.com/BerriAI/litellm/pull/41012) | `BerriAI/litellm` (59k⭐) | fix(proxy): case-insensitive User-Agent header lookup in _get_user_agent… |
@@ -77,11 +77,12 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 | [#71842](https://github.com/pandas-dev/pandas/pull/71842) | `pandas-dev/pandas` (50k⭐) | BUG: json_normalize max_level KeyError for non-string mapping keys (GH#7… |
 | [#2020](https://github.com/alibaba/open-code-review/pull/2020) | `alibaba/open-code-review` (46k⭐) | fix(tool): keep code_search workspace mode working with submodule.recurse |
 | [#67465](https://github.com/ray-project/ray/pull/67465) | `ray-project/ray` (44k⭐) | Fix train_test_split sizes lost to float truncation and stratified counts |
-| [#1003](https://github.com/BaaRai/ARTEX/pull/1003) | `BaaRai/ARTEX` (33k⭐) | fix(tools): keep coverage-only tools out of the shared domain registry |
 | [#497](https://github.com/hypit-ai/hypit/pull/497) | `hypit-ai/hypit` (30k⭐) | fix(visual-track): declare VisualClipMotion as a Track Surface output |
 | [#2020](https://github.com/yamadashy/repomix/pull/2020) | `yamadashy/repomix` (29k⭐) | fix(mcp): allow root workspace directory in sandbox containment check |
+| [#3832](https://github.com/xerj-org/xerj/pull/3832) | `xerj-org/xerj` (23k⭐) | fix(autoindex): split diverged identical files into two groups |
+| [#2220](https://github.com/1jehuang/jcode/pull/2220) | `1jehuang/jcode` (22k⭐) | fix(provider): honour api = "responses" on named OpenAI-compatible profi… |
 
-Plus open work in `jcode`, `OpenBot`, `codex-switcher`, `caura`, `awesome-llm-security`, `plugins`, `dask`, `firecrawl-mcp-server`, `opencodex`, `bifrost`, `nod`, `onnx`, `awesome-mcp-devtools`, `mypy`, `Trail-Code`, `xerj`.
+Plus open work in `OpenBot`, `codex-switcher`, `caura`, `awesome-llm-security`, `plugins`, `dask`, `firecrawl-mcp-server`, `opencodex`, `bifrost`, `nod`, `onnx`, `awesome-mcp-devtools`, `mypy`, `Trail-Code`.
 
 ---
 
