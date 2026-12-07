@@ -9,13 +9,13 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 
 ### 🌟 Open Source Contributions
 
-*170 PRs · 64 upstream repos · 49 merged · 30 in review · December 2026*
+*170 PRs · 63 upstream repos · 49 merged · 29 in review · December 2026*
 
 **Merged**
 
 | PR | Repo | Change |
 |----|------|--------|
-| [#257](https://github.com/wrong-nebula/forma/pull/257) | `wrong-nebula/forma` (11k⭐) | feat(lint): scale contact tolerance to units and report DISJOINT pairs |
+| [#257](https://github.com/wrong-nebula/sculta/pull/257) | `wrong-nebula/sculta` (13k⭐) | feat(lint): scale contact tolerance to units and report DISJOINT pairs |
 | [#1003](https://github.com/BaaRai/ARTEX/pull/1003) | `BaaRai/ARTEX` (33k⭐) | fix(tools): keep coverage-only tools out of the shared domain registry |
 | [#27](https://github.com/cconverse711/awesome-pre-commit/pull/27) | `cconverse711/awesome-pre-commit` | Add diffshield to Python hooks |
 | [#1767](https://github.com/mvanhorn/last30days-skill/pull/1767) | `mvanhorn/last30days-skill` (68k⭐) | fix(competitors): stop JSON null snippets from becoming "None" peers |
@@ -82,7 +82,7 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 | [#3832](https://github.com/xerj-org/xerj/pull/3832) | `xerj-org/xerj` (23k⭐) | fix(autoindex): split diverged identical files into two groups |
 | [#1827](https://github.com/DuarteSantos8/openGym/pull/1827) | `DuarteSantos8/openGym` (23k⭐) | A routine setting cleared through the MCP stays cleared (#1746) |
 
-Plus open work in `jcode`, `OpenBot`, `codex-switcher`, `caura`, `awesome-llm-security`, `plugins`, `dask`, `firecrawl-mcp-server`, `opencodex`, `bifrost`, `nod`, `onnx`, `awesome-mcp-devtools`, `mypy`, `statsmodels`, `Trail-Code`.
+Plus open work in `jcode`, `OpenBot`, `codex-switcher`, `caura`, `awesome-llm-security`, `plugins`, `dask`, `firecrawl-mcp-server`, `bifrost`, `nod`, `onnx`, `awesome-mcp-devtools`, `mypy`, `statsmodels`, `Trail-Code`.
 
 ---
 
