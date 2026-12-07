@@ -9,7 +9,7 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 
 ### 🌟 Open Source Contributions
 
-*172 PRs · 65 upstream repos · 50 merged · 30 in review · December 2026*
+*170 PRs · 64 upstream repos · 49 merged · 30 in review · December 2026*
 
 **Merged**
 
@@ -51,7 +51,6 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 | [#360](https://github.com/storytold/gridcraft/pull/360) | `storytold/gridcraft` (2.7k⭐) | fix(ribbon): Watch Window layout in Formulas ribbon (#342) |
 | [#8247](https://github.com/maximhq/bifrost/pull/8247) | `maximhq/bifrost` (8.7k⭐) | fix(logstore): truncate ClickHouse input histories to last message in li… |
 | [#15732](https://github.com/pingdotgg/t3code/pull/15732) | `pingdotgg/t3code` (25k⭐) | docs(install): polish binary install destination phrasing |
-| [#2463](https://github.com/debpalash/VoiceStudio/pull/2463) | `debpalash/VoiceStudio` (50k⭐) | fix(download): validate HTTP 206 and Content-Range in segmented download |
 | [#258](https://github.com/mvschwarz/openrig/pull/258) | `mvschwarz/openrig` (3.1k⭐) | fix(daemon): create output directory when packing bundle |
 | [#3](https://github.com/bnku/codex-switcher/pull/3) | `bnku/codex-switcher` | fix: choose supported model when recovering after account switch |
 | [#2](https://github.com/bnku/codex-switcher/pull/2) | `bnku/codex-switcher` | fix: resume every limited desktop task after account switch |
