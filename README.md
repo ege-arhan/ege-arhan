@@ -9,7 +9,7 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 
 ### 🌟 Open Source Contributions
 
-*170 PRs · 63 upstream repos · 49 merged · 29 in review · December 2026*
+*173 PRs · 64 upstream repos · 49 merged · 31 in review · December 2026*
 
 **Merged**
 
@@ -82,7 +82,7 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 | [#3832](https://github.com/xerj-org/xerj/pull/3832) | `xerj-org/xerj` (23k⭐) | fix(autoindex): split diverged identical files into two groups |
 | [#1827](https://github.com/DuarteSantos8/openGym/pull/1827) | `DuarteSantos8/openGym` (23k⭐) | A routine setting cleared through the MCP stays cleared (#1746) |
 
-Plus open work in `jcode`, `OpenBot`, `codex-switcher`, `caura`, `awesome-llm-security`, `plugins`, `dask`, `firecrawl-mcp-server`, `bifrost`, `nod`, `onnx`, `awesome-mcp-devtools`, `mypy`, `statsmodels`, `Trail-Code`.
+Plus open work in `jcode`, `OpenBot`, `codex-switcher`, `caura`, `awesome-llm-security`, `plugins`, `dask`, `safe-anything`, `firecrawl-mcp-server`, `ffmpeg-skill`, `bifrost`, `onnx`, `awesome-mcp-devtools`, `mypy`, `scipy`, `statsmodels`, `Trail-Code`.
 
 ---
 
