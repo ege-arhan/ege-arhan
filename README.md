@@ -9,12 +9,13 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 
 ### 🌟 Open Source Contributions
 
-*173 PRs · 64 upstream repos · 49 merged · 31 in review · December 2026*
+*173 PRs · 64 upstream repos · 50 merged · 30 in review · December 2026*
 
 **Merged**
 
 | PR | Repo | Change |
 |----|------|--------|
+| [#347](https://github.com/erkamyaman/safe-anything/pull/347) | `erkamyaman/safe-anything` (1.1k⭐) | fix(mcp): refuse a non-boolean offline or include_tests value |
 | [#257](https://github.com/wrong-nebula/sculta/pull/257) | `wrong-nebula/sculta` (13k⭐) | feat(lint): scale contact tolerance to units and report DISJOINT pairs |
 | [#1003](https://github.com/BaaRai/ARTEX/pull/1003) | `BaaRai/ARTEX` (33k⭐) | fix(tools): keep coverage-only tools out of the shared domain registry |
 | [#27](https://github.com/cconverse711/awesome-pre-commit/pull/27) | `cconverse711/awesome-pre-commit` | Add diffshield to Python hooks |
@@ -82,7 +83,7 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 | [#3832](https://github.com/xerj-org/xerj/pull/3832) | `xerj-org/xerj` (23k⭐) | fix(autoindex): split diverged identical files into two groups |
 | [#1827](https://github.com/DuarteSantos8/openGym/pull/1827) | `DuarteSantos8/openGym` (23k⭐) | A routine setting cleared through the MCP stays cleared (#1746) |
 
-Plus open work in `jcode`, `OpenBot`, `codex-switcher`, `caura`, `awesome-llm-security`, `plugins`, `dask`, `safe-anything`, `firecrawl-mcp-server`, `ffmpeg-skill`, `bifrost`, `onnx`, `awesome-mcp-devtools`, `mypy`, `scipy`, `statsmodels`, `Trail-Code`.
+Plus open work in `jcode`, `OpenBot`, `codex-switcher`, `caura`, `awesome-llm-security`, `plugins`, `dask`, `firecrawl-mcp-server`, `ffmpeg-skill`, `bifrost`, `onnx`, `awesome-mcp-devtools`, `mypy`, `scipy`, `statsmodels`, `Trail-Code`.
 
 ---
 
