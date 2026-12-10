@@ -9,12 +9,13 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 
 ### 🌟 Open Source Contributions
 
-*175 PRs · 66 upstream repos · 51 merged · 31 in review · December 2026*
+*178 PRs · 68 upstream repos · 52 merged · 33 in review · December 2026*
 
 **Merged**
 
 | PR | Repo | Change |
 |----|------|--------|
+| [#882](https://github.com/kajisho5/ffmpeg-skill/pull/882) | `kajisho5/ffmpeg-skill` (12k⭐) | fix(caption): burn Thai and other complex scripts with shaping=complex |
 | [#1161](https://github.com/erkamyaman/unslop-anything/pull/1161) | `erkamyaman/unslop-anything` (3.5k⭐) | fix(detect): flag hover-scale written as a percentage (#1157) |
 | [#347](https://github.com/erkamyaman/safe-anything/pull/347) | `erkamyaman/safe-anything` (1.1k⭐) | fix(mcp): refuse a non-boolean offline or include_tests value |
 | [#257](https://github.com/wrong-nebula/sculta/pull/257) | `wrong-nebula/sculta` (13k⭐) | feat(lint): scale contact tolerance to units and report DISJOINT pairs |
@@ -84,7 +85,7 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 | [#3832](https://github.com/xerj-org/xerj/pull/3832) | `xerj-org/xerj` (23k⭐) | fix(autoindex): split diverged identical files into two groups |
 | [#1827](https://github.com/DuarteSantos8/openGym/pull/1827) | `DuarteSantos8/openGym` (23k⭐) | A routine setting cleared through the MCP stays cleared (#1746) |
 
-Plus open work in `jcode`, `OpenBot`, `codex-switcher`, `caura`, `awesome-llm-security`, `plugins`, `dask`, `firecrawl-mcp-server`, `ffmpeg-skill`, `bifrost`, `onnx`, `awesome-mcp-devtools`, `mypy`, `scipy`, `statsmodels`, `autoharness`, `Trail-Code`.
+Plus open work in `jcode`, `OpenBot`, `codex-switcher`, `caura`, `awesome-llm-security`, `plugins`, `dask`, `firecrawl-mcp-server`, `kayavak-opensource`, `bifrost`, `onnx`, `awesome-mcp-devtools`, `mypy`, `scipy`, `statsmodels`, `sympy`, `autoharness`, `Trail-Code`, `sculta`.
 
 ---
 
