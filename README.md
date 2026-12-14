@@ -9,12 +9,14 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 
 ### 🌟 Open Source Contributions
 
-*188 PRs · 73 upstream repos · 54 merged · 36 in review · December 2026*
+*188 PRs · 73 upstream repos · 56 merged · 34 in review · December 2026*
 
 **Merged**
 
 | PR | Repo | Change |
 |----|------|--------|
+| [#277](https://github.com/velloo-design/velloo/pull/277) | `velloo-design/velloo` | fix(cli): scan a scanDir the user named under a test or fixture directory |
+| [#1827](https://github.com/DuarteSantos8/openGym/pull/1827) | `DuarteSantos8/openGym` (23k⭐) | A routine setting cleared through the MCP stays cleared (#1746) |
 | [#1785](https://github.com/samanhappy/mcphub/pull/1785) | `samanhappy/mcphub` (2.9k⭐) | fix(settings): stop returning password hashes, OAuth secrets and user co… |
 | [#419](https://github.com/wrong-nebula/sculta/pull/419) | `wrong-nebula/sculta` (13k⭐) | fix(lint): skip FLOATING_SHELL for intentional at=[...] bodies |
 | [#882](https://github.com/kajisho5/ffmpeg-skill/pull/882) | `kajisho5/ffmpeg-skill` (12k⭐) | fix(caption): burn Thai and other complex scripts with shaping=complex |
@@ -84,10 +86,10 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 | [#667](https://github.com/hypit-ai/hypit/pull/667) | `hypit-ai/hypit` (30k⭐) | fix(video): accept --project in vocabulary |
 | [#497](https://github.com/hypit-ai/hypit/pull/497) | `hypit-ai/hypit` (30k⭐) | fix(visual-track): declare VisualClipMotion as a Track Surface output |
 | [#2020](https://github.com/yamadashy/repomix/pull/2020) | `yamadashy/repomix` (29k⭐) | fix(mcp): allow root workspace directory in sandbox containment check |
-| [#1827](https://github.com/DuarteSantos8/openGym/pull/1827) | `DuarteSantos8/openGym` (23k⭐) | A routine setting cleared through the MCP stays cleared (#1746) |
 | [#2220](https://github.com/1jehuang/jcode/pull/2220) | `1jehuang/jcode` (22k⭐) | fix(provider): honour api = "responses" on named OpenAI-compatible profi… |
+| [#8883](https://github.com/onnx/onnx/pull/8883) | `onnx/onnx` (22k⭐) | fix(reference): saturate QuantizeLinear on int32 overflow instead of wra… |
 
-Plus open work in `OpenBot`, `FreeToken`, `codex-switcher`, `caura`, `awesome-llm-security`, `plugins`, `cython`, `dask`, `rakazo`, `firecrawl-mcp-server`, `kayavak-opensource`, `bifrost`, `onnx`, `awesome-mcp-devtools`, `mypy`, `scipy`, `statsmodels`, `box`, `Awesome-LLMOps`, `autoharness`, `Trail-Code`, `velloo`.
+Plus open work in `OpenBot`, `FreeToken`, `codex-switcher`, `caura`, `awesome-llm-security`, `plugins`, `cython`, `dask`, `rakazo`, `firecrawl-mcp-server`, `kayavak-opensource`, `bifrost`, `awesome-mcp-devtools`, `mypy`, `scipy`, `statsmodels`, `box`, `Awesome-LLMOps`, `autoharness`, `Trail-Code`.
 
 ---
 
