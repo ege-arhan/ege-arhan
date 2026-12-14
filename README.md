@@ -9,7 +9,7 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 
 ### 🌟 Open Source Contributions
 
-*188 PRs · 73 upstream repos · 56 merged · 34 in review · December 2026*
+*187 PRs · 72 upstream repos · 54 merged · 34 in review · December 2026*
 
 **Merged**
 
@@ -18,11 +18,9 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 | [#277](https://github.com/velloo-design/velloo/pull/277) | `velloo-design/velloo` | fix(cli): scan a scanDir the user named under a test or fixture directory |
 | [#1827](https://github.com/DuarteSantos8/openGym/pull/1827) | `DuarteSantos8/openGym` (23k⭐) | A routine setting cleared through the MCP stays cleared (#1746) |
 | [#1785](https://github.com/samanhappy/mcphub/pull/1785) | `samanhappy/mcphub` (2.9k⭐) | fix(settings): stop returning password hashes, OAuth secrets and user co… |
-| [#419](https://github.com/wrong-nebula/sculta/pull/419) | `wrong-nebula/sculta` (13k⭐) | fix(lint): skip FLOATING_SHELL for intentional at=[...] bodies |
 | [#882](https://github.com/kajisho5/ffmpeg-skill/pull/882) | `kajisho5/ffmpeg-skill` (12k⭐) | fix(caption): burn Thai and other complex scripts with shaping=complex |
 | [#1161](https://github.com/erkamyaman/unslop-anything/pull/1161) | `erkamyaman/unslop-anything` (3.5k⭐) | fix(detect): flag hover-scale written as a percentage (#1157) |
 | [#347](https://github.com/erkamyaman/safe-anything/pull/347) | `erkamyaman/safe-anything` (1.1k⭐) | fix(mcp): refuse a non-boolean offline or include_tests value |
-| [#257](https://github.com/wrong-nebula/sculta/pull/257) | `wrong-nebula/sculta` (13k⭐) | feat(lint): scale contact tolerance to units and report DISJOINT pairs |
 | [#1003](https://github.com/BaaRai/ARTEX/pull/1003) | `BaaRai/ARTEX` (33k⭐) | fix(tools): keep coverage-only tools out of the shared domain registry |
 | [#27](https://github.com/cconverse711/awesome-pre-commit/pull/27) | `cconverse711/awesome-pre-commit` | Add diffshield to Python hooks |
 | [#1767](https://github.com/mvanhorn/last30days-skill/pull/1767) | `mvanhorn/last30days-skill` (68k⭐) | fix(competitors): stop JSON null snippets from becoming "None" peers |
