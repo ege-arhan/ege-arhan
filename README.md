@@ -9,12 +9,15 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 
 ### 🌟 Open Source Contributions
 
-*189 PRs · 74 upstream repos · 55 merged · 35 in review · December 2026*
+*194 PRs · 77 upstream repos · 58 merged · 36 in review · December 2026*
 
 **Merged**
 
 | PR | Repo | Change |
 |----|------|--------|
+| [#2611](https://github.com/erkamyaman/rust-anything/pull/2611) | `erkamyaman/rust-anything` (8.9k⭐) | fix(effects): reject Content-Length bodies over the body limit |
+| [#909](https://github.com/trailhq/Trail-Code/pull/909) | `trailhq/Trail-Code` (11k⭐) | fix(mcp): exit when the launcher that started the server goes away |
+| [#236](https://github.com/cloudflare/security-audit-skill/pull/236) | `cloudflare/security-audit-skill` (88k⭐) | run-agents: an agent that exited nonzero or was killed gives no reply |
 | [#893](https://github.com/trailhq/Trail-Code/pull/893) | `trailhq/Trail-Code` (11k⭐) | fix(cursor): name the hook shim by its repo-relative path |
 | [#277](https://github.com/velloo-design/velloo/pull/277) | `velloo-design/velloo` | fix(cli): scan a scanDir the user named under a test or fixture directory |
 | [#1827](https://github.com/DuarteSantos8/openGym/pull/1827) | `DuarteSantos8/openGym` (23k⭐) | A routine setting cleared through the MCP stays cleared (#1746) |
@@ -76,19 +79,19 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 | PR | Repo | Change |
 |----|------|--------|
 | [#5409](https://github.com/firecrawl/firecrawl/pull/5409) | `firecrawl/firecrawl` (196k⭐) | fix(python-sdk): retain extracted attributes on Document |
-| [#236](https://github.com/cloudflare/security-audit-skill/pull/236) | `cloudflare/security-audit-skill` (88k⭐) | run-agents: an agent that exited nonzero or was killed gives no reply |
 | [#49609](https://github.com/BerriAI/litellm/pull/49609) | `BerriAI/litellm` (59k⭐) | fix(otel): export virtual key metadata into baggage when allowlisted |
 | [#41243](https://github.com/BerriAI/litellm/pull/41243) | `BerriAI/litellm` (59k⭐) | fix(passthrough): keep adaptive thinking/effort on native /v1/messages p… |
 | [#41012](https://github.com/BerriAI/litellm/pull/41012) | `BerriAI/litellm` (59k⭐) | fix(proxy): case-insensitive User-Agent header lookup in _get_user_agent… |
 | [#71842](https://github.com/pandas-dev/pandas/pull/71842) | `pandas-dev/pandas` (50k⭐) | BUG: json_normalize max_level KeyError for non-string mapping keys (GH#7… |
 | [#2020](https://github.com/alibaba/open-code-review/pull/2020) | `alibaba/open-code-review` (46k⭐) | fix(tool): keep code_search workspace mode working with submodule.recurse |
 | [#67465](https://github.com/ray-project/ray/pull/67465) | `ray-project/ray` (44k⭐) | Fix train_test_split sizes lost to float truncation and stratified counts |
+| [#59101](https://github.com/sgl-project/sglang/pull/59101) | `sgl-project/sglang` (40k⭐) | [Fix] ollama: map options.seed to sampling_seed |
 | [#667](https://github.com/hypit-ai/hypit/pull/667) | `hypit-ai/hypit` (30k⭐) | fix(video): accept --project in vocabulary |
 | [#497](https://github.com/hypit-ai/hypit/pull/497) | `hypit-ai/hypit` (30k⭐) | fix(visual-track): declare VisualClipMotion as a Track Surface output |
 | [#2020](https://github.com/yamadashy/repomix/pull/2020) | `yamadashy/repomix` (29k⭐) | fix(mcp): allow root workspace directory in sandbox containment check |
 | [#2220](https://github.com/1jehuang/jcode/pull/2220) | `1jehuang/jcode` (22k⭐) | fix(provider): honour api = "responses" on named OpenAI-compatible profi… |
 
-Plus open work in `OpenBot`, `FreeToken`, `codex-switcher`, `caura`, `awesome-llm-security`, `plugins`, `cython`, `dask`, `rakazo`, `firecrawl-mcp-server`, `kayavak-opensource`, `bifrost`, `onnx`, `awesome-mcp-devtools`, `mypy`, `scipy`, `statsmodels`, `box`, `sympy`, `Awesome-LLMOps`, `autoharness`, `Trail-Code`.
+Plus open work in `OpenBot`, `FreeToken`, `codex-switcher`, `caura`, `awesome-llm-security`, `plugins`, `cython`, `dask`, `rakazo`, `firecrawl-mcp-server`, `interpret`, `kayavak-opensource`, `bifrost`, `FreeHand`, `onnx`, `awesome-mcp-devtools`, `mypy`, `scipy`, `statsmodels`, `box`, `sympy`, `Awesome-LLMOps`, `autoharness`.
 
 ---
 
