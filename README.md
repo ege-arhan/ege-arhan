@@ -9,7 +9,7 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 
 ### 🌟 Open Source Contributions
 
-*194 PRs · 77 upstream repos · 58 merged · 36 in review · December 2026*
+*197 PRs · 79 upstream repos · 58 merged · 39 in review · December 2026*
 
 **Merged**
 
@@ -91,7 +91,7 @@ AI & Automation Engineer | Building practical systems with LLMs, agents, and mod
 | [#2020](https://github.com/yamadashy/repomix/pull/2020) | `yamadashy/repomix` (29k⭐) | fix(mcp): allow root workspace directory in sandbox containment check |
 | [#2220](https://github.com/1jehuang/jcode/pull/2220) | `1jehuang/jcode` (22k⭐) | fix(provider): honour api = "responses" on named OpenAI-compatible profi… |
 
-Plus open work in `OpenBot`, `FreeToken`, `codex-switcher`, `caura`, `awesome-llm-security`, `plugins`, `cython`, `dask`, `rakazo`, `firecrawl-mcp-server`, `interpret`, `kayavak-opensource`, `bifrost`, `FreeHand`, `onnx`, `awesome-mcp-devtools`, `mypy`, `scipy`, `statsmodels`, `box`, `sympy`, `Awesome-LLMOps`, `autoharness`.
+Plus open work in `OpenBot`, `FreeToken`, `codex-switcher`, `caura`, `awesome-llm-security`, `plugins`, `cython`, `dask`, `rakazo`, `firecrawl-mcp-server`, `interpret`, `kayavak-opensource`, `bifrost`, `FreeHand`, `onnx`, `optuna`, `awesome-mcp-devtools`, `mypy`, `scipy`, `statsmodels`, `box`, `treg`, `sympy`, `Awesome-LLMOps`, `autoharness`.
 
 ---
 
